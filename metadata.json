@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Code Previewer",
+  "description": "An interactive web application to write, preview, and get AI-powered explanations for HTML, CSS, and JavaScript code snippets.",
+  "requestFramePermissions": []
+}
